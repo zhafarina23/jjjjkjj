@@ -1,0 +1,1811 @@
+# The configurations that used for the recording, feel free to edit them
+config:
+
+  # Specify a command to be executed
+  # like `/bin/bash -l`, `ls`, or any other commands
+  # the default is bash for Linux
+  # or powershell.exe for Windows
+  command: powershell.exe
+  
+  # Specify the current working directory path
+  # the default is the current working directory path
+  cwd: C:\Users\zhafathaya
+  
+  # Export additional ENV variables
+  env:
+    recording: true
+  
+  # Explicitly set the number of columns
+  # or use `auto` to take the current
+  # number of columns of your shell
+  cols: 120
+  
+  # Explicitly set the number of rows
+  # or use `auto` to take the current
+  # number of rows of your shell
+  rows: 30
+  
+  # Amount of times to repeat GIF
+  # If value is -1, play once
+  # If value is 0, loop indefinitely
+  # If value is a positive number, loop n times
+  repeat: 0
+  
+  # Quality
+  # 1 - 100
+  quality: 100
+  
+  # Delay between frames in ms
+  # If the value is `auto` use the actual recording delays
+  frameDelay: auto
+  
+  # Maximum delay between frames in ms
+  # Ignored if the `frameDelay` isn't set to `auto`
+  # Set to `auto` to prevent limiting the max idle time
+  maxIdleTime: 2000
+  
+  # The surrounding frame box
+  # The `type` can be null, window, floating, or solid`
+  # To hide the title use the value null
+  # Don't forget to add a backgroundColor style with a null as type
+  frameBox:
+    type: floating
+    title: Terminalizer
+    style:
+      border: 0px black solid
+      # boxShadow: none
+      # margin: 0px
+  
+  # Add a watermark image to the rendered gif
+  # You need to specify an absolute path for
+  # the image on your machine or a URL, and you can also
+  # add your own CSS styles
+  watermark:
+    imagePath: null
+    style:
+      position: absolute
+      right: 15px
+      bottom: 15px
+      width: 100px
+      opacity: 0.9
+  
+  # Cursor style can be one of
+  # `block`, `underline`, or `bar`
+  cursorStyle: block
+  
+  # Font family
+  # You can use any font that is installed on your machine
+  # in CSS-like syntax
+  fontFamily: "Monaco, Lucida Console, Ubuntu Mono, Monospace"
+  
+  # The size of the font
+  fontSize: 12
+  
+  # The height of lines
+  lineHeight: 1
+  
+  # The spacing between letters
+  letterSpacing: 0
+  
+  # Theme
+  theme:
+    background: "transparent"
+    foreground: "#afafaf"
+    cursor: "#c7c7c7"
+    black: "#232628"
+    red: "#fc4384"
+    green: "#b3e33b"
+    yellow: "#ffa727"
+    blue: "#75dff2"
+    magenta: "#ae89fe"
+    cyan: "#708387"
+    white: "#d5d5d0"
+    brightBlack: "#626566"
+    brightRed: "#ff7fac"
+    brightGreen: "#c8ed71"
+    brightYellow: "#ebdf86"
+    brightBlue: "#75dff2"
+    brightMagenta: "#ae89fe"
+    brightCyan: "#b1c6ca"
+    brightWhite: "#f9f9f4"
+  
+# Records, feel free to edit them
+records:
+  - delay: 1087
+    content: "\e[?9001h\e[?1004h"
+  - delay: 145
+    content: "\e[?25l\e[2J\e[m\e[HWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\e[4;1HInstall the latest PowerShell for new features and improvements! https://aka.ms/PSWindows\e]0;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\a\e[?25h"
+  - delay: 14
+    content: "\e[?25l\e[6;1H\e[?25h"
+  - delay: 228
+    content: 'PS C:\Users\zhafathaya> '
+  - delay: 2516
+    content: "\e[?25l"
+  - delay: 23
+    content: "\e[91m\e[6;23H> \e[37m&\e[?25h"
+  - delay: 2210
+    content: "\e[m\e[?25l"
+  - delay: 17
+    content: "\e[37m\b& \e[?25h"
+  - delay: 1466
+    content: "\e[m\e[?25l"
+  - delay: 21
+    content: "\e[37m\e[6;25H& \e[36m\"\e[?25h"
+  - delay: 1164
+    content: "\e[m\e[?25l"
+  - delay: 24
+    content: "\e[37m\e[6;25H& \e[36m\"C\e[?25h"
+  - delay: 1782
+    content: "\e[m\e[?25l"
+  - delay: 17
+    content: "\e[37m\e[6;25H& \e[36m\"C:\e[?25h"
+  - delay: 1477
+    content: "\e[m\e[?25l"
+  - delay: 10
+    content: "\e[37m\e[6;25H& \e[36m\"C:P\e[?25h"
+  - delay: 507
+    content: "\e[m\e[?25l"
+  - delay: 23
+    content: "\e[37m\e[6;25H& \e[36m\"C: \b\e[?25h"
+  - delay: 153
+    content: "\e[m\e[?25l"
+  - delay: 22
+    content: "\e[37m\e[6;25H& \e[36m\"C \b\e[?25h"
+  - delay: 1231
+    content: "\e[m\e[?25l"
+  - delay: 22
+    content: "\e[37m\e[6;25H& \e[36m\"C\\\e[?25h"
+  - delay: 997
+    content: "\e[m\e[?25l"
+  - delay: 20
+    content: "\e[37m\e[6;25H& \e[36m\"C\\P\e[?25h"
+  - delay: 356
+    content: "\e[m\e[?25l"
+  - delay: 17
+    content: "\e[37m\e[6;25H& \e[36m\"C\\Pr\e[?25h"
+  - delay: 239
+    content: "\e[m\e[?25l"
+  - delay: 11
+    content: "\e[37m\e[6;25H& \e[36m\"C\\Pro\e[?25h"
+  - delay: 280
+    content: "\e[m\e[?25l"
+  - delay: 19
+    content: "\e[37m\e[6;25H& \e[36m\"C\\Prog\e[?25h"
+  - delay: 175
+    content: "\e[m\e[?25l"
+  - delay: 9
+    content: "\e[37m\e[6;25H& \e[36m\"C\\Progr\e[?25h"
+  - delay: 145
+    content: "\e[m\e[?25l"
+  - delay: 11
+    content: "\e[37m\e[6;25H& \e[36m\"C\\Progra\e[?25h"
+  - delay: 214
+    content: "\e[m\e[?25l"
+  - delay: 22
+    content: "\e[37m\e[6;25H& \e[36m\"C\\Program\e[?25h"
+  - delay: 221
+    content: "\e[m\e[?25l"
+  - delay: 11
+    content: "\e[37m\e[6;25H& \e[36m\"C\\Program \e[?25h"
+  - delay: 287
+    content: "\e[m\e[?25l"
+  - delay: 10
+    content: "\e[37m\e[6;25H& \e[36m\"C\\Program F\e[?25h"
+  - delay: 354
+    content: "\e[m\e[?25l"
+  - delay: 20
+    content: "\e[37m\e[6;25H& \e[36m\"C\\Program Fi\e[?25h"
+  - delay: 160
+    content: "\e[m\e[?25l"
+  - delay: 13
+    content: "\e[37m\e[6;25H& \e[36m\"C\\Program Fil\e[?25h"
+  - delay: 103
+    content: "\e[m\e[?25l"
+  - delay: 22
+    content: "\e[37m\e[6;25H& \e[36m\"C\\Program File\e[?25h"
+  - delay: 198
+    content: "\e[m\e[?25l"
+  - delay: 19
+    content: "\e[37m\e[6;25H& \e[36m\"C\\Program Files\e[?25h"
+  - delay: 11317
+    content: "\e[m\b"
+  - delay: 172
+    content: "\b"
+  - delay: 150
+    content: "\b"
+  - delay: 191
+    content: "\b"
+  - delay: 148
+    content: "\b"
+  - delay: 190
+    content: "\b"
+  - delay: 305
+    content: "\b"
+  - delay: 158
+    content: "\b"
+  - delay: 186
+    content: "\b"
+  - delay: 169
+    content: "\b"
+  - delay: 148
+    content: "\b"
+  - delay: 181
+    content: "\b"
+  - delay: 681
+    content: "\b"
+  - delay: 354
+    content: "\b"
+  - delay: 736
+    content: "\e[?25l"
+  - delay: 18
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\e[6;30H\e[?25h"
+  - delay: 561
+    content: "\e[m\e[1C"
+  - delay: 261
+    content: "\e[1C"
+  - delay: 140
+    content: "\e[1C"
+  - delay: 205
+    content: "\e[1C"
+  - delay: 126
+    content: "\e[1C"
+  - delay: 198
+    content: "\e[1C"
+  - delay: 184
+    content: "\e[1C"
+  - delay: 175
+    content: "\e[1C"
+  - delay: 191
+    content: "\e[1C"
+  - delay: 153
+    content: "\e[1C"
+  - delay: 196
+    content: "\e[1C"
+  - delay: 134
+    content: "\e[1C"
+  - delay: 361
+    content: "\e[1C"
+  - delay: 205
+    content: "\e[1C"
+  - delay: 493
+    content: "\e[?25l"
+  - delay: 12
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files \e[?25h"
+  - delay: 7851
+    content: "\e[m\e[?25l"
+  - delay: 23
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files \b\e[?25h"
+  - delay: 616
+    content: "\e[m\e[?25l"
+  - delay: 24
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\\e[?25h"
+  - delay: 815
+    content: "\e[m\e[?25l"
+  - delay: 11
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\M\e[?25h"
+  - delay: 243
+    content: "\e[m\e[?25l"
+  - delay: 24
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\Ma\e[?25h"
+  - delay: 138
+    content: "\e[m\e[?25l"
+  - delay: 18
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\Mar\e[?25h"
+  - delay: 265
+    content: "\e[m\e[?25l"
+  - delay: 15
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\Mari\e[?25h"
+  - delay: 83
+    content: "\e[m\e[?25l"
+  - delay: 12
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\Maria\e[?25h"
+  - delay: 454
+    content: "\e[m\e[?25l"
+  - delay: 14
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaD\e[?25h"
+  - delay: 317
+    content: "\e[m\e[?25l"
+  - delay: 11
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDn\e[?25h"
+  - delay: 626
+    content: "\e[m\e[?25l"
+  - delay: 13
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaD \b\e[?25h"
+  - delay: 475
+    content: "\e[m\e[?25l"
+  - delay: 11
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB\e[?25h"
+  - delay: 338
+    content: "\e[m\e[?25l"
+  - delay: 20
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB \e[?25h"
+  - delay: 474
+    content: "\e[m\e[?25l"
+  - delay: 10
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 1\e[?25h"
+  - delay: 223
+    content: "\e[m\e[?25l"
+  - delay: 12
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12\e[?25h"
+  - delay: 353
+    content: "\e[m\e[?25l"
+  - delay: 22
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.\e[?25h"
+  - delay: 282
+    content: "\e[m\e[?25l"
+  - delay: 14
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\e[?25h"
+  - delay: 1053
+    content: "\e[m\e[?25l"
+  - delay: 14
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\\e[?25h"
+  - delay: 1022
+    content: "\e[m\e[?25l"
+  - delay: 9
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\b\e[?25h"
+  - delay: 271
+    content: "\e[m\e[?25l"
+  - delay: 10
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bi\e[?25h"
+  - delay: 178
+    content: "\e[m\e[?25l"
+  - delay: 12
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bin\e[?25h"
+  - delay: 797
+    content: "\e[m\e[?25l"
+  - delay: 15
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bin\\\e[?25h"
+  - delay: 445
+    content: "\e[m\e[?25l"
+  - delay: 9
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bin\\m\e[?25h"
+  - delay: 260
+    content: "\e[m\e[?25l"
+  - delay: 22
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bin\\my\e[?25h"
+  - delay: 249
+    content: "\e[m\e[?25l"
+  - delay: 17
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bin\\mys\e[?25h"
+  - delay: 271
+    content: "\e[m\e[?25l"
+  - delay: 10
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bin\\mysq\e[?25h"
+  - delay: 268
+    content: "\e[m\e[?25l"
+  - delay: 16
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bin\\mysql\e[?25h"
+  - delay: 1637
+    content: "\e[m\e[?25l"
+  - delay: 9
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bin\\mysql.\e[?25h"
+  - delay: 256
+    content: "\e[m\e[?25l"
+  - delay: 24
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bin\\mysql.e\e[?25h"
+  - delay: 640
+    content: "\e[m\e[?25l"
+  - delay: 18
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bin\\mysql.ex\e[?25h"
+  - delay: 301
+    content: "\e[m\e[?25l"
+  - delay: 12
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bin\\mysql.exe\e[?25h"
+  - delay: 1919
+    content: "\e[m\e[?25l"
+  - delay: 21
+    content: "\e[6;23H> \e[37m& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bin\\mysql.exe\"\e[?25h"
+  - delay: 788
+    content: "\e[m\e[?25l"
+  - delay: 11
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bin\\mysql.exe\" \e[?25h"
+  - delay: 25215
+    content: "\e[m\e[?25l"
+  - delay: 11
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bin\\mysql.exe\" \e[37m-\e[?25h"
+  - delay: 395
+    content: "\e[m\e[?25l"
+  - delay: 11
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bin\\mysql.exe\" \e[90m-u\e[?25h"
+  - delay: 750
+    content: "\e[m\e[?25l"
+  - delay: 18
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bin\\mysql.exe\" \e[90m-u \e[?25h"
+  - delay: 431
+    content: "\e[m\e[?25l"
+  - delay: 20
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bin\\mysql.exe\" \e[90m-u \e[37mr\e[?25h"
+  - delay: 250
+    content: "\e[m\e[?25l"
+  - delay: 17
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bin\\mysql.exe\" \e[90m-u \e[37mro\e[?25h"
+  - delay: 144
+    content: "\e[m\e[?25l"
+  - delay: 12
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bin\\mysql.exe\" \e[90m-u \e[37mroo\e[?25h"
+  - delay: 142
+    content: "\e[m\e[?25l"
+  - delay: 14
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bin\\mysql.exe\" \e[90m-u \e[37mroot\e[?25h"
+  - delay: 982
+    content: "\e[m\e[?25l"
+  - delay: 21
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bin\\mysql.exe\" \e[90m-u \e[37mroot \e[?25h"
+  - delay: 412
+    content: "\e[m\e[?25l"
+  - delay: 11
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bin\\mysql.exe\" \e[90m-u \e[37mroot -\e[?25h"
+  - delay: 271
+    content: "\e[m\e[?25l"
+  - delay: 10
+    content: "\e[37m\e[6;25H& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bin\\mysql.exe\" \e[90m-u \e[37mroot \e[90m-p\e[?25h"
+  - delay: 927
+    content: "\e[m"
+  - delay: 16
+    content: "\r\n"
+  - delay: 48
+    content: E
+  - delay: 15
+    content: 'nter password: '
+  - delay: 1020
+    content: '*'
+  - delay: 121
+    content: '*'
+  - delay: 279
+    content: '*'
+  - delay: 418
+    content: '*'
+  - delay: 117
+    content: '*'
+  - delay: 266
+    content: '*'
+  - delay: 174
+    content: '*'
+  - delay: 826
+    content: "\r\n"
+  - delay: 77
+    content: Welcome to the MariaDB monitor.  Commands end with ; or \g.
+  - delay: 14
+    content: "\e[?25l\r\nYour MariaDB connection id is 15\r\nServer version: 12.0.2-MariaDB mariadb.org binary distribution\e[12;1HCopyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.\e[14;1HType 'help;' or '\\h' for help. Type '\\c' to clear the current input statement.\e[16;1HMariaDB [(none)]> \e[?25h"
+  - delay: 3230
+    content: S
+  - delay: 305
+    content: H
+  - delay: 603
+    content: O
+  - delay: 151
+    content: W
+  - delay: 312
+    content: ' '
+  - delay: 192
+    content: D
+  - delay: 217
+    content: A
+  - delay: 112
+    content: T
+  - delay: 118
+    content: A
+  - delay: 194
+    content: B
+  - delay: 170
+    content: A
+  - delay: 320
+    content: S
+  - delay: 303
+    content: E
+  - delay: 243
+    content: S
+  - delay: 634
+    content: ;
+  - delay: 535
+    content: "\r\n"
+  - delay: 21
+    content: "\e[?25l+--------------------+\r\n| Database           |\r\n+--------------------+\r\n| information_schema |\r\n| mysql              |\r\n| performance_schema |\r\n| perpustakaan       |\r\n| sys                |\r\n+--------------------+\r\n5 rows in set (0.001 sec)\e[28;1HMariaDB [(none)]> \e[?25h"
+  - delay: 6459
+    content: D
+  - delay: 659
+    content: R
+  - delay: 611
+    content: O
+  - delay: 213
+    content: P
+  - delay: 521
+    content: ' '
+  - delay: 505
+    content: D
+  - delay: 135
+    content: A
+  - delay: 142
+    content: T
+  - delay: 123
+    content: A
+  - delay: 184
+    content: B
+  - delay: 115
+    content: A
+  - delay: 268
+    content: S
+  - delay: 309
+    content: E
+  - delay: 588
+    content: ' '
+  - delay: 968
+    content: p
+  - delay: 133
+    content: e
+  - delay: 207
+    content: r
+  - delay: 162
+    content: p
+  - delay: 245
+    content: u
+  - delay: 84
+    content: s
+  - delay: 170
+    content: t
+  - delay: 166
+    content: a
+  - delay: 229
+    content: k
+  - delay: 265
+    content: a
+  - delay: 358
+    content: a
+  - delay: 225
+    content: 'n'
+  - delay: 646
+    content: ;
+  - delay: 568
+    content: "\r\n"
+  - delay: 19
+    content: "Query OK, 1 row affected (0.019 sec)\r\n\nMariaDB [(none)]>\e[1C"
+  - delay: 2142
+    content: S
+  - delay: 347
+    content: H
+  - delay: 317
+    content: O
+  - delay: 490
+    content: W
+  - delay: 272
+    content: ' '
+  - delay: 292
+    content: D
+  - delay: 244
+    content: A
+  - delay: 136
+    content: T
+  - delay: 121
+    content: A
+  - delay: 130
+    content: B
+  - delay: 137
+    content: A
+  - delay: 219
+    content: S
+  - delay: 242
+    content: E
+  - delay: 245
+    content: S
+  - delay: 532
+    content: ;
+  - delay: 549
+    content: "\r\n+--------------------+\r\n| Database           |\r\n+--------------------+\r\n| information_schema |\r\n| mysql              |\r\n| performance_schema |\r\n| sys                |\r\n+--------------------+\r\n4 rows in set (0.002 sec)\r\n"
+  - delay: 17
+    content: "\nMariaDB [(none)]>\e[1C"
+  - delay: 2491
+    content: C
+  - delay: 237
+    content: R
+  - delay: 199
+    content: E
+  - delay: 154
+    content: A
+  - delay: 172
+    content: T
+  - delay: 168
+    content: E
+  - delay: 513
+    content: ' '
+  - delay: 1110
+    content: A
+  - delay: 630
+    content: "\b \b"
+  - delay: 470
+    content: D
+  - delay: 175
+    content: A
+  - delay: 140
+    content: T
+  - delay: 143
+    content: A
+  - delay: 392
+    content: B
+  - delay: 114
+    content: A
+  - delay: 242
+    content: S
+  - delay: 205
+    content: E
+  - delay: 351
+    content: ' '
+  - delay: 1598
+    content: p
+  - delay: 124
+    content: e
+  - delay: 286
+    content: r
+  - delay: 142
+    content: p
+  - delay: 293
+    content: u
+  - delay: 124
+    content: s
+  - delay: 212
+    content: t
+  - delay: 290
+    content: a
+  - delay: 170
+    content: k
+  - delay: 314
+    content: a
+  - delay: 289
+    content: a
+  - delay: 217
+    content: 'n'
+  - delay: 597
+    content: ;
+  - delay: 465
+    content: "\r\nQuery OK, 1 row affected (0.002 sec)\r\n"
+  - delay: 16
+    content: "\nMariaDB [(none)]>\e[1C"
+  - delay: 1606
+    content: U
+  - delay: 213
+    content: S
+  - delay: 221
+    content: E
+  - delay: 301
+    content: ' '
+  - delay: 655
+    content: p
+  - delay: 131
+    content: e
+  - delay: 232
+    content: r
+  - delay: 106
+    content: p
+  - delay: 339
+    content: u
+  - delay: 115
+    content: s
+  - delay: 164
+    content: t
+  - delay: 192
+    content: a
+  - delay: 180
+    content: k
+  - delay: 102
+    content: a
+  - delay: 196
+    content: a
+  - delay: 134
+    content: 'n'
+  - delay: 666
+    content: ;
+  - delay: 448
+    content: "\r\nDatabase changed"
+  - delay: 17
+    content: "\r\nMariaDB [perpustakaan]>\e[1C"
+  - delay: 21654
+    content: S
+  - delay: 241
+    content: E
+  - delay: 154
+    content: L
+  - delay: 104
+    content: E
+  - delay: 640
+    content: C
+  - delay: 216
+    content: T
+  - delay: 4589
+    content: ' '
+  - delay: 356
+    content: D
+  - delay: 127
+    content: A
+  - delay: 159
+    content: T
+  - delay: 94
+    content: A
+  - delay: 370
+    content: B
+  - delay: 114
+    content: A
+  - delay: 217
+    content: S
+  - delay: 213
+    content: E
+  - delay: 1517
+    content: (
+  - delay: 305
+    content: )
+  - delay: 805
+    content: ;
+  - delay: 3816
+    content: "\r\n+--------------+\r\n| DATABASE()   |\r\n+--------------+\r\n| perpustakaan |\r\n+--------------+\r\n1 row in set (0.000 sec)\r\n"
+  - delay: 9
+    content: "\nMariaDB [perpustakaan]>\e[1C"
+  - delay: 9001
+    content: C
+  - delay: 293
+    content: R
+  - delay: 222
+    content: E
+  - delay: 186
+    content: A
+  - delay: 195
+    content: T
+  - delay: 217
+    content: E
+  - delay: 530
+    content: ' '
+  - delay: 269
+    content: T
+  - delay: 100
+    content: A
+  - delay: 156
+    content: B
+  - delay: 324
+    content: L
+  - delay: 148
+    content: E
+  - delay: 827
+    content: ' '
+  - delay: 6613
+    content: b
+  - delay: 217
+    content: u
+  - delay: 185
+    content: k
+  - delay: 173
+    content: u
+  - delay: 409
+    content: ' '
+  - delay: 458
+    content: (
+  - delay: 849
+    content: "\r\n"
+  - delay: 11
+    content: '    -> '
+  - delay: 3506
+    content: I
+  - delay: 798
+    content: D
+  - delay: 1049
+    content: _
+  - delay: 1270
+    content: b
+  - delay: 199
+    content: u
+  - delay: 225
+    content: k
+  - delay: 184
+    content: u
+  - delay: 646
+    content: ' '
+  - delay: 6944
+    content: I
+  - delay: 215
+    content: 'N'
+  - delay: 225
+    content: T
+  - delay: 401
+    content: ' '
+  - delay: 253
+    content: A
+  - delay: 109
+    content: U
+  - delay: 209
+    content: T
+  - delay: 308
+    content: O
+  - delay: 1344
+    content: _
+  - delay: 378
+    content: I
+  - delay: 300
+    content: 'N'
+  - delay: 332
+    content: C
+  - delay: 208
+    content: R
+  - delay: 191
+    content: E
+  - delay: 226
+    content: M
+  - delay: 111
+    content: E
+  - delay: 124
+    content: 'N'
+  - delay: 247
+    content: T
+  - delay: 406
+    content: ' '
+  - delay: 5745
+    content: P
+  - delay: 207
+    content: R
+  - delay: 230
+    content: I
+  - delay: 213
+    content: M
+  - delay: 111
+    content: A
+  - delay: 319
+    content: R
+  - delay: 551
+    content: 'Y'
+  - delay: 200
+    content: ' '
+  - delay: 304
+    content: K
+  - delay: 89
+    content: E
+  - delay: 449
+    content: 'Y'
+  - delay: 900
+    content: ','
+  - delay: 8632
+    content: "\r\n"
+  - delay: 19
+    content: '    -> '
+  - delay: 2190
+    content: j
+  - delay: 182
+    content: u
+  - delay: 202
+    content: d
+  - delay: 170
+    content: u
+  - delay: 783
+    content: l
+  - delay: 556
+    content: ' '
+  - delay: 695
+    content: V
+  - delay: 218
+    content: A
+  - delay: 349
+    content: R
+  - delay: 566
+    content: C
+  - delay: 317
+    content: H
+  - delay: 1096
+    content: A
+  - delay: 590
+    content: R
+  - delay: 2615
+    content: (
+  - delay: 640
+    content: '9'
+  - delay: 187
+    content: '0'
+  - delay: 493
+    content: )
+  - delay: 616
+    content: ','
+  - delay: 466
+    content: "\r\n"
+  - delay: 19
+    content: '    -> '
+  - delay: 1287
+    content: p
+  - delay: 218
+    content: e
+  - delay: 152
+    content: 'n'
+  - delay: 233
+    content: g
+  - delay: 99
+    content: a
+  - delay: 178
+    content: r
+  - delay: 138
+    content: a
+  - delay: 346
+    content: g
+  - delay: 506
+    content: "\b \b"
+  - delay: 362
+    content: 'n'
+  - delay: 180
+    content: g
+  - delay: 421
+    content: ' '
+  - delay: 693
+    content: V
+  - delay: 128
+    content: A
+  - delay: 150
+    content: R
+  - delay: 211
+    content: C
+  - delay: 236
+    content: H
+  - delay: 88
+    content: A
+  - delay: 167
+    content: R
+  - delay: 1322
+    content: (
+  - delay: 672
+    content: '9'
+  - delay: 180
+    content: '0'
+  - delay: 676
+    content: )
+  - delay: 1989
+    content: ','
+  - delay: 801
+    content: "\r\n"
+  - delay: 19
+    content: '    -> '
+  - delay: 8071
+    content: p
+  - delay: 151
+    content: e
+  - delay: 214
+    content: 'n'
+  - delay: 82
+    content: e
+  - delay: 253
+    content: r
+  - delay: 224
+    content: b
+  - delay: 364
+    content: i
+  - delay: 273
+    content: t
+  - delay: 1213
+    content: ' '
+  - delay: 553
+    content: V
+  - delay: 214
+    content: A
+  - delay: 130
+    content: R
+  - delay: 225
+    content: C
+  - delay: 245
+    content: H
+  - delay: 132
+    content: A
+  - delay: 160
+    content: R
+  - delay: 243
+    content: ' '
+  - delay: 734
+    content: "\b \b"
+  - delay: 269
+    content: C
+  - delay: 1595
+    content: (
+  - delay: 636
+    content: '9'
+  - delay: 837
+    content: '0'
+  - delay: 444
+    content: )
+  - delay: 782
+    content: ','
+  - delay: 703
+    content: "\r\n"
+  - delay: 22
+    content: '    -> '
+  - delay: 1896
+    content: t
+  - delay: 282
+    content: e
+  - delay: 168
+    content: m
+  - delay: 264
+    content: p
+  - delay: 121
+    content: a
+  - delay: 192
+    content: t
+  - delay: 581
+    content: _
+  - delay: 725
+    content: t
+  - delay: 106
+    content: e
+  - delay: 328
+    content: r
+  - delay: 100
+    content: b
+  - delay: 242
+    content: i
+  - delay: 229
+    content: t
+  - delay: 419
+    content: ' '
+  - delay: 1738
+    content: V
+  - delay: 100
+    content: A
+  - delay: 214
+    content: R
+  - delay: 196
+    content: C
+  - delay: 273
+    content: H
+  - delay: 118
+    content: A
+  - delay: 195
+    content: R
+  - delay: 2158
+    content: (
+  - delay: 314
+    content: '9'
+  - delay: 248
+    content: '0'
+  - delay: 669
+    content: )
+  - delay: 856
+    content: ','
+  - delay: 518
+    content: "\r\n"
+  - delay: 22
+    content: '    -> '
+  - delay: 2256
+    content: t
+  - delay: 142
+    content: a
+  - delay: 156
+    content: h
+  - delay: 200
+    content: u
+  - delay: 238
+    content: 'n'
+  - delay: 1133
+    content: _
+  - delay: 508
+    content: t
+  - delay: 252
+    content: e
+  - delay: 212
+    content: r
+  - delay: 126
+    content: b
+  - delay: 229
+    content: i
+  - delay: 216
+    content: t
+  - delay: 1403
+    content: ' '
+  - delay: 1332
+    content: 'Y'
+  - delay: 157
+    content: E
+  - delay: 256
+    content: A
+  - delay: 202
+    content: R
+  - delay: 1456
+    content: ','
+  - delay: 927
+    content: "\r\n"
+  - delay: 15
+    content: '    -> '
+  - delay: 1330
+    content: i
+  - delay: 147
+    content: s
+  - delay: 293
+    content: b
+  - delay: 186
+    content: 'n'
+  - delay: 887
+    content: ' '
+  - delay: 2195
+    content: I
+  - delay: 204
+    content: 'N'
+  - delay: 225
+    content: T
+  - delay: 12867
+    content: "\b \b"
+  - delay: 182
+    content: "\b \b"
+  - delay: 125
+    content: "\b \b"
+  - delay: 944
+    content: V
+  - delay: 106
+    content: A
+  - delay: 154
+    content: R
+  - delay: 189
+    content: C
+  - delay: 254
+    content: H
+  - delay: 94
+    content: A
+  - delay: 162
+    content: R
+  - delay: 1312
+    content: (
+  - delay: 1109
+    content: '2'
+  - delay: 199
+    content: '0'
+  - delay: 5892
+    content: )
+  - delay: 2321
+    content: ' '
+  - delay: 1025
+    content: U
+  - delay: 286
+    content: 'N'
+  - delay: 401
+    content: I
+  - delay: 247
+    content: Q
+  - delay: 240
+    content: U
+  - delay: 244
+    content: E
+  - delay: 6718
+    content: "\r\n"
+  - delay: 11
+    content: '    -> '
+  - delay: 1362
+    content: )
+  - delay: 768
+    content: ;
+  - delay: 646
+    content: "\r\n"
+  - delay: 8
+    content: 'ERROR 4161 (HY000): Unknown data type: ''VARCHARC'''
+  - delay: 15
+    content: "\r\nMariaDB [perpustakaan]>\e[1C"
+  - delay: 9133
+    content: C
+  - delay: 314
+    content: R
+  - delay: 448
+    content: E
+  - delay: 275
+    content: A
+  - delay: 170
+    content: T
+  - delay: 223
+    content: E
+  - delay: 864
+    content: ' '
+  - delay: 219
+    content: T
+  - delay: 112
+    content: A
+  - delay: 115
+    content: B
+  - delay: 342
+    content: L
+  - delay: 95
+    content: E
+  - delay: 792
+    content: ' '
+  - delay: 201
+    content: b
+  - delay: 229
+    content: u
+  - delay: 225
+    content: k
+  - delay: 155
+    content: u
+  - delay: 665
+    content: ' '
+  - delay: 419
+    content: (
+  - delay: 851
+    content: "\r\n"
+  - delay: 13
+    content: '    -> '
+  - delay: 973
+    content: CREATE TABLE buku (
+  - delay: 746
+    content: "\e[?25l\e[30;8H);\e[17X\e[?25h"
+  - delay: 460
+    content: "\e[?25l\e[30;8Hisbn VARCHAR(20) UNIQUE\e[?25h"
+  - delay: 780
+    content: "\e[?25l\e[30;8Htahun_terbit YEAR,     \e[30;26H\e[?25h"
+  - delay: 186
+    content: "\e[?25l\e[30;8Htempat_terbit VARCHAR(90),\e[?25h"
+  - delay: 206
+    content: "\e[?25l\e[30;8Hpenerbit VARCHARC(90),    \e[30;30H\e[?25h"
+  - delay: 313
+    content: "\e[?25l\e[30;8Hpengarang VARCHAR(90),\e[?25h"
+  - delay: 354
+    content: "\e[?25l\e[30;8Hjudul VARCHAR(90),    \e[30;26H\e[?25h"
+  - delay: 637
+    content: "\e[?25l\e[30;8HID_buku INT AUTO_INCREMENT PRIMARY KEY,\e[?25h"
+  - delay: 1590
+    content: "\r\n"
+  - delay: 16
+    content: '    -> '
+  - delay: 923
+    content: 'ID_buku INT AUTO_INCREMENT PRIMARY KEY,'
+  - delay: 300
+    content: "\e[?25l\e[30;8HCREATE TABLE buku (\e[20X\e[?25h"
+  - delay: 620
+    content: "\e[?25l\e[30;8HSELECT DATABASE(); \b\e[?25h"
+  - delay: 397
+    content: "\e[?25l\e[30;8HUSE perpustakaan; \b\e[?25h"
+  - delay: 200
+    content: "\e[?25l\e[30;8HCREATE DATABASE perpustakaan;\e[?25h"
+  - delay: 320
+    content: "\e[?25l\e[30;8HSHOW DATABASES;\e[14X\e[?25h"
+  - delay: 277
+    content: "\e[?25l\e[30;8HDROP DATABASE perpustakaan;\e[?25h"
+  - delay: 365
+    content: "\e[?25l\e[30;8HSHOW DATABASES;\e[12X\e[?25h"
+  - delay: 1762
+    content: "\e[?25l\e[30;8HDROP DATABASE perpustakaan;\e[?25h"
+  - delay: 464
+    content: "\e[?25l\e[30;8HSHOW DATABASES;\e[12X\e[?25h"
+  - delay: 644
+    content: "\e[?25l\e[30;8HCREATE DATABASE perpustakaan;\e[?25h"
+  - delay: 477
+    content: "\e[?25l\e[30;8HUSE perpustakaan;\e[12X\e[?25h"
+  - delay: 373
+    content: "\e[?25l\e[30;8HSELECT DATABASE();\e[?25h"
+  - delay: 410
+    content: "\e[?25l\e[30;8HCREATE TABLE buku (\e[?25h"
+  - delay: 441
+    content: "\e[?25l\e[30;8HID_buku INT AUTO_INCREMENT PRIMARY KEY,\e[?25h"
+  - delay: 726
+    content: "\e[?25l\e[30;8Hjudul VARCHAR(90),\e[21X\e[?25h"
+  - delay: 1538
+    content: "\r\n"
+  - delay: 10
+    content: '    -> '
+  - delay: 502
+    content: 'pengarang VARCHAR(90),'
+  - delay: 408
+    content: "\e[?25l\e[30;8Hpenerbit VARCHARC(90),\e[?25h"
+  - delay: 943
+    content: "\e[?25l\e[30;8Hpenerbit VARCHARC(90),\e[?25h"
+  - delay: 585
+    content: "\e[?25l\e[30;8Hpengarang VARCHAR(90),\e[?25h"
+  - delay: 3818
+    content: "\r\n"
+  - delay: 21
+    content: '    -> '
+  - delay: 500
+    content: 'penerbit VARCHARC(90),'
+  - delay: 1461
+    content: "\b"
+  - delay: 194
+    content: "\b"
+  - delay: 171
+    content: "\b"
+  - delay: 196
+    content: "\b"
+  - delay: 1148
+    content: "\b"
+  - delay: 363
+    content: "\e[?25l\b(90), \e[30;24H\e[?25h"
+  - delay: 523
+    content: "\e[1C"
+  - delay: 266
+    content: "\e[1C"
+  - delay: 299
+    content: "\e[1C"
+  - delay: 310
+    content: "\e[1C"
+  - delay: 697
+    content: "\e[1C"
+  - delay: 930
+    content: "\r\n"
+  - delay: 23
+    content: '    -> '
+  - delay: 1257
+    content: 'penerbit VARCHAR(90),'
+  - delay: 576
+    content: "\e[?25l\e[30;8Hpengarang VARCHAR(90),\e[?25h"
+  - delay: 976
+    content: "\e[?25l\e[30;8Hjudul VARCHAR(90),    \e[30;26H\e[?25h"
+  - delay: 744
+    content: "\e[?25l\e[30;8HID_buku INT AUTO_INCREMENT PRIMARY KEY,\e[?25h"
+  - delay: 1042
+    content: "\e[?25l\e[30;8HCREATE TABLE buku (\e[20X\e[?25h"
+  - delay: 611
+    content: "\e[?25l\e[30;8H);\e[17X\e[?25h"
+  - delay: 1478
+    content: "\e[?25l\e[30;8Hisbn VARCHAR(20) UNIQUE\e[?25h"
+  - delay: 897
+    content: "\e[?25l\e[30;8Htahun_terbit YEAR,     \e[30;26H\e[?25h"
+  - delay: 1596
+    content: "\r\n"
+  - delay: 19
+    content: '    -> '
+  - delay: 537
+    content: 'tahun_terbit YEAR,'
+  - delay: 857
+    content: "\e[?25l\e[30;8Htempat_terbit VARCHAR(90),\e[?25h"
+  - delay: 575
+    content: "\e[?25l\e[30;8Htahun_terbit YEAR,        \e[30;26H\e[?25h"
+  - delay: 240
+    content: "\e[?25l\e[30;8Hisbn VARCHAR(20) UNIQUE\e[?25h"
+  - delay: 2087
+    content: "\r\n"
+  - delay: 12
+    content: '    -> '
+  - delay: 855
+    content: isbn VARCHAR(20) UNIQUE
+  - delay: 593
+    content: "\e[?25l\e[30;8H);\e[21X\e[?25h"
+  - delay: 1131
+    content: "\r\n"
+  - delay: 10
+    content: "Query OK, 0 rows affected (0.010 sec)\r\n"
+  - delay: 9
+    content: "\nMariaDB [perpustakaan]>\e[1C"
+  - delay: 197167
+    content: I
+  - delay: 241
+    content: 'N'
+  - delay: 200
+    content: S
+  - delay: 266
+    content: E
+  - delay: 198
+    content: R
+  - delay: 196
+    content: T
+  - delay: 268
+    content: ' '
+  - delay: 343
+    content: I
+  - delay: 191
+    content: 'N'
+  - delay: 242
+    content: T
+  - delay: 312
+    content: O
+  - delay: 541
+    content: ' '
+  - delay: 5432
+    content: b
+  - delay: 227
+    content: u
+  - delay: 219
+    content: k
+  - delay: 229
+    content: u
+  - delay: 404
+    content: ' '
+  - delay: 817
+    content: (
+  - delay: 1558
+    content: j
+  - delay: 177
+    content: u
+  - delay: 161
+    content: d
+  - delay: 95
+    content: u
+  - delay: 309
+    content: l
+  - delay: 878
+    content: ','
+  - delay: 1272
+    content: ' '
+  - delay: 474
+    content: p
+  - delay: 133
+    content: e
+  - delay: 230
+    content: 'n'
+  - delay: 242
+    content: g
+  - delay: 322
+    content: a
+  - delay: 132
+    content: r
+  - delay: 140
+    content: a
+  - delay: 187
+    content: 'n'
+  - delay: 190
+    content: g
+  - delay: 483
+    content: ','
+  - delay: 230
+    content: ' '
+  - delay: 807
+    content: p
+  - delay: 105
+    content: e
+  - delay: 276
+    content: 'n'
+  - delay: 123
+    content: e
+  - delay: 286
+    content: r
+  - delay: 131
+    content: b
+  - delay: 210
+    content: i
+  - delay: 226
+    content: t
+  - delay: 1468
+    content: ','
+  - delay: 233
+    content: ' '
+  - delay: 391
+    content: t
+  - delay: 142
+    content: a
+  - delay: 175
+    content: h
+  - delay: 194
+    content: u
+  - delay: 212
+    content: 'n'
+  - delay: 1270
+    content: _
+  - delay: 931
+    content: t
+  - delay: 172
+    content: e
+  - delay: 112
+    content: r
+  - delay: 297
+    content: b
+  - delay: 238
+    content: i
+  - delay: 238
+    content: t
+  - delay: 3022
+    content: ','
+  - delay: 1588
+    content: ' '
+  - delay: 384
+    content: i
+  - delay: 155
+    content: s
+  - delay: 235
+    content: b
+  - delay: 244
+    content: 'n'
+  - delay: 1228
+    content: )
+  - delay: 8249
+    content: V
+  - delay: 133
+    content: A
+  - delay: 273
+    content: L
+  - delay: 221
+    content: U
+  - delay: 152
+    content: E
+  - delay: 267
+    content: S
+  - delay: 900
+    content: "\b"
+  - delay: 194
+    content: "\b"
+  - delay: 170
+    content: "\b"
+  - delay: 142
+    content: "\b"
+  - delay: 129
+    content: "\b"
+  - delay: 318
+    content: "\b"
+  - delay: 212
+    content: "\e[?25l VALUES\e[30;91H\e[?25h"
+  - delay: 370
+    content: "\e[1C"
+  - delay: 288
+    content: "\e[1C"
+  - delay: 215
+    content: "\e[1C"
+  - delay: 261
+    content: "\e[1C"
+  - delay: 320
+    content: "\e[1C"
+  - delay: 2932
+    content: "\e[1C"
+  - delay: 1171
+    content: "\e[?25l\e[30;25HCREATE TABLE buku (\e[53X\e[?25h"
+  - delay: 678
+    content: "\e[?25l\e[30;25HID_buku INT AUTO_INCREMENT PRIMARY KEY,\e[?25h"
+  - delay: 623
+    content: "\e[?25l\e[30;25HID_buku INT AUTO_INCREMENT PRIMARY KEY,\e[?25h"
+  - delay: 617
+    content: "\b"
+  - delay: 672
+    content: "\e[?25l\e[30;25HCREATE TABLE buku (\e[20X\e[?25h"
+  - delay: 569
+    content: "\e[?25l\e[30;25H);\e[17X\e[?25h"
+  - delay: 439
+    content: "\e[?25l\e[30;25Hisbn VARCHAR(20) UNIQUE\e[?25h"
+  - delay: 1015
+    content: "\e[?25l\e[30;25Htahun_terbit YEAR,     \e[30;43H\e[?25h"
+  - delay: 964
+    content: "\e[?25l\e[30;25Hisbn VARCHAR(20) UNIQUE\e[?25h"
+  - delay: 379
+    content: "\e[?25l\e[30;25H);\e[21X\e[?25h"
+  - delay: 409
+    content: "\e[?25l\e[30;25HCREATE TABLE buku (\e[?25h"
+  - delay: 408
+    content: "\e[?25l\e[30;25HID_buku INT AUTO_INCREMENT PRIMARY KEY,\e[?25h"
+  - delay: 794
+    content: "\e[?25l\e[30;25Hjudul VARCHAR(90),\e[21X\e[?25h"
+  - delay: 520
+    content: "\e[?25l\e[30;25Hpengarang VARCHAR(90),\e[?25h"
+  - delay: 321
+    content: "\e[?25l\e[30;25Hpenerbit VARCHAR(90), \b\e[?25h"
+  - delay: 183
+    content: "\e[?25l\e[30;25Htahun_terbit YEAR,   \e[30;43H\e[?25h"
+  - delay: 219
+    content: "\e[?25l\e[30;25Hisbn VARCHAR(20) UNIQUE\e[?25h"
+  - delay: 146
+    content: "\e[?25l\e[30;25H);\e[21X\e[?25h"
+  - delay: 894
+    content: "\e[?25l\e[30;25Hisbn VARCHAR(20) UNIQUE\e[?25h"
+  - delay: 207
+    content: "\e[?25l\e[30;25Htahun_terbit YEAR,     \e[30;43H\e[?25h"
+  - delay: 180
+    content: "\e[?25l\e[30;25Hpenerbit VARCHAR(90),\e[?25h"
+  - delay: 176
+    content: "\e[?25l\e[30;25Hpengarang VARCHAR(90),\e[?25h"
+  - delay: 164
+    content: "\e[?25l\e[30;25Hjudul VARCHAR(90),    \e[30;43H\e[?25h"
+  - delay: 210
+    content: "\e[?25l\e[30;25HID_buku INT AUTO_INCREMENT PRIMARY KEY,\e[?25h"
+  - delay: 157
+    content: "\e[?25l\e[30;25HCREATE TABLE buku (\e[20X\e[?25h"
+  - delay: 218
+    content: "\e[?25l\e[30;25H);\e[17X\e[?25h"
+  - delay: 505
+    content: "\e[?25l\e[30;25Hisbn VARCHAR(20) UNIQUE\e[?25h"
+  - delay: 361
+    content: "\e[?25l\e[30;25Htahun_terbit YEAR,     \e[30;43H\e[?25h"
+  - delay: 383
+    content: "\e[?25l\e[30;25Htempat_terbit VARCHAR(90),\e[?25h"
+  - delay: 219
+    content: "\e[?25l\e[30;25Hpenerbit VARCHARC(90),    \e[30;47H\e[?25h"
+  - delay: 207
+    content: "\e[?25l\e[30;25Hpengarang VARCHAR(90),\e[?25h"
+  - delay: 215
+    content: "\e[?25l\e[30;25Hjudul VARCHAR(90),    \e[30;43H\e[?25h"
+  - delay: 196
+    content: "\e[?25l\e[30;25HID_buku INT AUTO_INCREMENT PRIMARY KEY,\e[?25h"
+  - delay: 209
+    content: "\e[?25l\e[30;25HCREATE TABLE buku (\e[20X\e[?25h"
+  - delay: 181
+    content: "\e[?25l\e[30;25HSELECT DATABASE(); \b\e[?25h"
+  - delay: 387
+    content: "\e[?25l\e[30;25HUSE perpustakaan; \b\e[?25h"
+  - delay: 423
+    content: "\e[?25l\e[30;25HCREATE DATABASE perpustakaan;\e[?25h"
+  - delay: 245
+    content: "\e[?25l\e[30;25HSHOW DATABASES;\e[14X\e[?25h"
+  - delay: 294
+    content: "\e[?25l\e[30;25HDROP DATABASE perpustakaan;\e[?25h"
+  - delay: 550
+    content: "\e[?25l\e[30;25HSHOW DATABASES;\e[12X\e[?25h"
+  - delay: 5049
+    content: "\b \b"
+  - delay: 271
+    content: "\b \b"
+  - delay: 208
+    content: "\b \b"
+  - delay: 167
+    content: "\b \b"
+  - delay: 176
+    content: "\b \b"
+  - delay: 172
+    content: "\b \b"
+  - delay: 152
+    content: "\b \b"
+  - delay: 139
+    content: "\b \b"
+  - delay: 156
+    content: "\b \b"
+  - delay: 184
+    content: "\b \b"
+  - delay: 145
+    content: "\b \b"
+  - delay: 176
+    content: "\b \b"
+  - delay: 152
+    content: "\b \b"
+  - delay: 176
+    content: "\b \b"
+  - delay: 514
+    content: "\b \b"
+  - delay: 915
+    content: P
+  - delay: 1774
+    content: "\b \b"
+  - delay: 521
+    content: S
+  - delay: 338
+    content: H
+  - delay: 270
+    content: O
+  - delay: 221
+    content: W
+  - delay: 541
+    content: ' '
+  - delay: 31
+    content: D
+  - delay: 33
+    content: A
+  - delay: 31
+    content: T
+  - delay: 32
+    content: A
+  - delay: 31
+    content: B
+  - delay: 38
+    content: A
+  - delay: 38
+    content: S
+  - delay: 39
+    content: E
+  - delay: 31
+    content: S
+  - delay: 32
+    content: ;
+  - delay: 1824
+    content: "\b \b"
+  - delay: 677
+    content: "\r\n"
+  - delay: 24
+    content: '    -> '
+  - delay: 605
+    content: "\r\n"
+  - delay: 19
+    content: '    -> '
+  - delay: 182
+    content: "\r\n"
+  - delay: 20
+    content: '    -> '
+  - delay: 1625
+    content: )
+  - delay: 779
+    content: ;
+  - delay: 291
+    content: "\r\nERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server versi\r\n\e[29;120Hion for the right syntax to use near ')' at line 4"
+  - delay: 20
+    content: "\r\nMariaDB [perpustakaan]>\e[1C"
+  - delay: 3546
+    content: );
+  - delay: 415
+    content: "\e[?25l\e[30;25HSHOW DATABASES\e[?25h"
+  - delay: 629
+    content: "\e[?25l\e[30;25H);\e[12X\e[?25h"
+  - delay: 413
+    content: "\e[?25l\e[30;25HSHOW DATABASES\e[?25h"
+  - delay: 290
+    content: "\e[?25l\e[30;25H);\e[12X\e[?25h"
+  - delay: 2910
+    content: E
+  - delay: 351
+    content: X
+  - delay: 162
+    content: I
+  - delay: 257
+    content: T
+  - delay: 661
+    content: "\r\nERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server versi\r\n\e[29;120Hion for the right syntax to use near ')' at line 1"
+  - delay: 12
+    content: "\r\n    ->\e[1C"
+  - delay: 1171
+    content: E
+  - delay: 306
+    content: X
+  - delay: 266
+    content: I
+  - delay: 316
+    content: T
+  - delay: 818
+    content: "\r\n"
+  - delay: 21
+    content: '    -> '
+  - delay: 1299
+    content: E
+  - delay: 324
+    content: X
+  - delay: 202
+    content: I
+  - delay: 235
+    content: T
+  - delay: 501
+    content: "\r\n"
+  - delay: 23
+    content: '    -> '
+  - delay: 2039
+    content: )
+  - delay: 471
+    content: ;
+  - delay: 289
+    content: "\r\nERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server versi\r\n\e[29;120Hion for the right syntax to use near 'EXIT\r\nEXIT\r\nEXIT\r\n)' at line 1"
+  - delay: 16
+    content: "\r\nMariaDB [perpustakaan]>\e[1C"
+  - delay: 907
+    content: E
+  - delay: 316
+    content: X
+  - delay: 142
+    content: I
+  - delay: 261
+    content: T
+  - delay: 514
+    content: "\r\nBye"
+  - delay: 16
+    content: "\r\n"
+  - delay: 16
+    content: 'PS C:\Users\zhafathaya> '
+  - delay: 1074
+    content: "\e[?25l"
+  - delay: 21
+    content: "\e[93mE\e[?25h"
+  - delay: 335
+    content: "\e[m\e[?25l"
+  - delay: 9
+    content: "\e[93m\bEX\e[?25h"
+  - delay: 648
+    content: "\e[m\e[?25l"
+  - delay: 12
+    content: "\e[93m\e[30;25HEXI\e[?25h"
+  - delay: 16
+    content: "\e[?25l\e[m\e[93m\e[30;25HEXII\e[?25h"
+  - delay: 269
+    content: "\e[m\e[?25l"
+  - delay: 12
+    content: "\e[93m\e[30;25HEXIIT\e[?25h"
+  - delay: 967
+    content: "\e[m\e[?25l"
+  - delay: 22
+    content: "\e[93m\e[30;25HEXII \b\e[?25h"
+  - delay: 304
+    content: "\e[m"
+  - delay: 12
+    content: "\r\n"
+  - delay: 196
+    content: "\e[38;5;9mEXII : The term 'EXII' is not recognized as the name of a cmdlet, function, script file, or operable program. Check \e[m\r\n\e[38;5;9mthe spelling of the name, or if a path was included, verify that the path is correct and try again.\e[m\r\n\e[38;5;9mAt line:1 char:1\e[m\r\n\e[38;5;9m+ EXII\e[m\r\n\e[38;5;9m+ ~~~~\e[m\r\n\e[38;5;9m    + CategoryInfo          : ObjectNotFound: (EXII:String) [], CommandNotFoundException\e[m\r\n\e[38;5;9m    + FullyQualifiedErrorId : CommandNotFoundException\e[m\r\n\e[38;5;9m\e[1C"
+  - delay: 18
+    content: "\e[m\r\n"
+  - delay: 16
+    content: 'PS C:\Users\zhafathaya> '
+  - delay: 952
+    content: "\e[?25l"
+  - delay: 18
+    content: "\e[93mE\e[?25h"
+  - delay: 404
+    content: "\e[m\e[?25l"
+  - delay: 17
+    content: "\e[93m\bEX\e[?25h"
+  - delay: 157
+    content: "\e[m\e[?25l"
+  - delay: 15
+    content: "\e[93m\e[30;25HEXI\e[?25h"
+  - delay: 231
+    content: "\e[m\e[?25l"
+  - delay: 20
+    content: "\e[92m\e[30;25HEXIT\e[?25h"
+  - delay: 777
+    content: "\e[m"
+  - delay: 21
+    content: "\r\n"
